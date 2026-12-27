@@ -208,26 +208,35 @@
     }
 
     .poem-page {
-      justify-content: space-between;
+      justify-content: flex-start;
       padding: 18px 20px;
       overflow-y: auto;
+      overscroll-behavior: contain;
       -webkit-overflow-scrolling: touch;
+      touch-action: pan-y;
+    }
+
+    .poem-inner {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      min-height: 100%;
     }
 
     .poem-body {
-      font-size: clamp(0.72rem, 2.35vw, 0.83rem);
-      line-height: 1.28;
+      font-size: clamp(0.75rem, 2.4vw, 0.84rem);
+      line-height: 1.32;
       color: #ddd6fe;
       font-style: italic;
       white-space: pre-line;
     }
 
     .ps {
-      margin-top: 8px;
-      padding-top: 7px;
+      margin-top: auto;
+      padding-top: 8px;
       border-top: 1px solid rgba(192, 132, 252, 0.25);
-      font-size: clamp(0.7rem, 2.2vw, 0.8rem);
-      line-height: 1.28;
+      font-size: clamp(0.72rem, 2.2vw, 0.8rem);
+      line-height: 1.3;
       color: #c084fc;
       flex-shrink: 0;
     }
@@ -357,7 +366,7 @@
         </div>
         <div class="face face-back cover-back">
           <div class="image-frame">
-            <img src="lettre .png" alt="Lettre d'amour">
+            <img src="lettre%20.png" alt="Lettre d'amour">
           </div>
         </div>
       </div>
@@ -379,9 +388,10 @@
 
       <div class="sheet" id="sheet3" style="z-index: 1;">
         <div class="face page-dark poem-page">
-          <div>
-            <h2>Poème</h2>
-            <p class="poem-body">Trois ans déjà que le temps a passé,
+          <div class="poem-inner">
+            <div>
+              <h2>Poème</h2>
+              <p class="poem-body">Trois ans déjà que le temps a passé,
 Nos chemins se sont tus sans vraiment se quitter.
 On n'est plus ensemble, mais le cœur se souvient,
 Que rien n'a effacé ce qui nous unit bien.
@@ -400,10 +410,11 @@ Trois ans qu'on s'aime encore, autrement, en silence,
 Avec ce goût amer d'une douce absence.
 Si la vie a changé le décor de nos jours,
 Mon cœur, lui, te garde au fond de ses détours.</p>
+            </div>
+            <p class="ps">
+              PS : Je suis pas très fort mais comme je sais que t'aimes bien les poèmes, j'ai essayé.
+            </p>
           </div>
-          <p class="ps">
-            PS : Je suis pas très fort mais comme je sais que t'aimes bien les poèmes, j'ai essayé.
-          </p>
         </div>
         <div class="face face-back back-cover">
           <p class="back-main">
